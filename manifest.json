@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Aesthetic Scroll Progress Bar",
+  "version": "1.0.0",
+  "description": "Adds a sleek, glowing neon-gradient scroll progress bar to the top of long articles.",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
